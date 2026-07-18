@@ -1,0 +1,13 @@
+[project]
+name = "voice-concierge-agent"
+version = "0.1.0"
+description = "Genesys + GPT Realtime conversational voice agent with router/domain agents, MCP tools, and guardrailed human escalation"
+requires-python = ">=3.10"
+dependencies = ["pydantic>=2", "websockets>=12", "pyyaml>=6"]
+
+[project.optional-dependencies]
+llm = ["openai>=1.40", "langgraph>=0.2", "langchain>=0.3"]
+dev = ["pytest>=8"]
+
+[tool.setuptools.packages.find]
+where = ["src"]
